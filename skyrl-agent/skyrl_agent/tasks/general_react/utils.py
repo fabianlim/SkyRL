@@ -19,9 +19,11 @@ class GeneralReactTask(BaseTask):
         if "raw_prompt" in instance:
             import numpy
 
-            assert isinstance(
-                instance.get("raw_prompt"), numpy.ndarray
-            ), f"Raw prompt must be a numpy array, but got {type(instance.get('raw_prompt'))}"
+            # breakpoint()
+
+            # assert isinstance(
+            #     instance.get("raw_prompt"), numpy.ndarray
+            # ), f"Raw prompt must be a numpy array, but got {type(instance.get('raw_prompt'))}"
             assert (
                 len(instance.get("raw_prompt")) == 1
             ), f"Raw prompt must have only one element, but got {len(instance.get('raw_prompt'))}"

@@ -180,7 +180,8 @@ class ReActAgent:
 
         # Prepare sampling params
         sampling_params = copy.deepcopy(self.sampling_params)
-        sampling_params["max_tokens"] = self.max_prompt_length - self.response_token_len
+        # sampling_params["max_tokens"] = self.max_prompt_length - self.response_token_len
+        sampling_params.pop('max_tokens')
 
         return input_ids, sampling_params
 
